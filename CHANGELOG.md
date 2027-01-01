@@ -1,5 +1,12 @@
 # Changelog
 
+## 2027-01-01 — 97 tools
+
+- Reached 97 live tools in English and Arabic.
+- Added Algeria Fan Hub — مركز الخضرة: Algeria match countdown, prediction and man-of-the-match cards, ideal lineup, qualification calculator and fan quiz. Unofficial fan tool; expected March 2027 dates are labeled unconfirmed, and card photos stay on the device.
+- Added APK Guardian & Rescue: inspect a suspicious APK's name, size, package structure and circumstances locally before installing, with emergency rescue steps if it was already installed. Honestly not an antivirus; the file is never run or uploaded.
+- Added embed widgets for both tools.
+
 ## 2027-01-01 — 95 tools
 
 - Reached 95 live tools in English and Arabic.

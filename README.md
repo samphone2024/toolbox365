@@ -1,6 +1,6 @@
 # TOOLBOX 365
 
-**95 free tools that run in your browser. Your files never leave your device.**
+**97 free tools that run in your browser. Your files never leave your device.**
 
 **Try it:** https://toolbox365.pages.dev/ · **بالعربية:** https://toolbox365.pages.dev/ar/
 
@@ -19,8 +19,8 @@ Most free tool sites ask you to upload a PDF or photo to a server you know nothi
 - **Creators** — hashtags, YouTube/TikTok estimates, title checks, engagement rates, and thumbnail previews
 - **Developer** — JSON, HTML, Base64, JWT, regex, meta tags, favicons, and everyday utilities
 - **Admin documents** — handwritten request, sworn declaration, job application, situation report, and administrative report generators
-- **Safety, files & small business** — Link Guardian, Application File Packager, Deadline Radar, Table Image to Excel/CSV, and Smart Shop Card with QR/WhatsApp
-- **Algeria & Islamic tools** — LMD/BEM/BAC averages, DZD amount in words, CCP/RIP key, Hijri converter, Zakat calculator, official vs parallel currency-rate indications, and a Ramadan imsakiya for 338 cities
+- **Safety, files & small business** — Link Guardian, APK Guardian & Rescue (inspect a suspicious APK locally before installing; not an antivirus, plus rescue steps if you already installed it), Application File Packager, Deadline Radar, Table Image to Excel/CSV, and Smart Shop Card with QR/WhatsApp
+- **Algeria & Islamic tools** — LMD/BEM/BAC averages, DZD amount in words, CCP/RIP key, Hijri converter, Zakat calculator, official vs parallel currency-rate indications, Algeria Fan Hub (match countdown, prediction/man-of-the-match cards, ideal lineup, qualification calculator, fan quiz; unofficial, expected dates labeled), and a Ramadan imsakiya for 338 cities
 
 The full interface is available in English and Arabic (RTL).
 
