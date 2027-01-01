@@ -19,7 +19,7 @@ Most free tool sites ask you to upload a PDF or photo to a server you know nothi
 - **Creators** — hashtags, YouTube/TikTok estimates, title checks, engagement rates, and thumbnail previews
 - **Developer** — JSON, HTML, Base64, JWT, regex, meta tags, favicons, and everyday utilities
 - **Admin documents** — handwritten request, sworn declaration, job application, situation report, and administrative report generators
-- **Safety, files & small business** — suspicious-link checker, application-file packager, deadline radar, table image to Excel/CSV, and smart shop card with QR/WhatsApp
+- **Safety, files & small business** — Link Guardian, Application File Packager, Deadline Radar, Table Image to Excel/CSV, and Smart Shop Card with QR/WhatsApp
 - **Algeria & Islamic tools** — LMD/BEM/BAC averages, DZD amount in words, CCP/RIP key, Hijri converter, Zakat calculator, official vs parallel currency-rate indications, and a Ramadan imsakiya for 338 cities
 
 The full interface is available in English and Arabic (RTL).
