@@ -1,6 +1,6 @@
 # TOOLBOX 365
 
-87 free tools that run in your browser. Your files never leave your device.
+**95 free tools that run in your browser. Your files never leave your device.**
 
 **Try it:** https://toolbox365.pages.dev/ · **بالعربية:** https://toolbox365.pages.dev/ar/
 
@@ -8,37 +8,41 @@
 
 ## Why we built this
 
-Most free tool sites ask you to upload your PDF or photo to a server you know
-nothing about, just to compress it or merge two pages. That always felt wrong
-to us. So everything here runs locally in the browser instead. No account,
-no installation, and pages you have visited keep working offline.
+Most free tool sites ask you to upload a PDF or photo to a server you know nothing about, just to compress it or merge two pages. That always felt wrong to us. So TOOLBOX 365 processes files locally in the browser instead: no account, no installation, and pages you have visited can keep working offline.
 
 ## What is inside
 
-- **Images** — compress, resize, convert formats, crop and split
-- **PDF** — merge, split, rotate, delete pages, PDF to images
-- **Text** — including an Arabic PDF text fixer for text that comes out reversed
-- **Students** — GPA and exam average calculators, citation generator, flashcards
-- **Creators** — hashtag generator, title checker, thumbnail preview
-- **Developer** — JSON/HTML formatting and everyday utilities
-- **Algeria** — LMD/BEM/BAC averages, DZD invoices with amount in words,
-  CCP/RIP key, Hijri converter, Zakat calculator, currency rates
-  (official Bank of Algeria rate vs parallel-market indication)
+- **Images** — compress, resize, convert, crop/split, rotate/flip, and compress to an exact size
+- **PDF & documents** — merge, split, rotate, delete pages, PDF to images, PDF compression, and Arabic OCR
+- **Arabic text** — repair reversed/fragmented Arabic copied from PDFs, remove diacritics, clean and normalize text
+- **Students** — GPA and BEM/BAC averages, citations, flashcards, equations, and study utilities
+- **Creators** — hashtags, YouTube/TikTok estimates, title checks, engagement rates, and thumbnail previews
+- **Developer** — JSON, HTML, Base64, JWT, regex, meta tags, favicons, and everyday utilities
+- **Admin documents** — handwritten request, sworn declaration, job application, situation report, and administrative report generators
+- **Safety, files & small business** — suspicious-link checker, application-file packager, deadline radar, table image to Excel/CSV, and smart shop card with QR/WhatsApp
+- **Algeria & Islamic tools** — LMD/BEM/BAC averages, DZD amount in words, CCP/RIP key, Hijri converter, Zakat calculator, official vs parallel currency-rate indications, and a Ramadan imsakiya for 338 cities
 
-The full interface is in English and Arabic (RTL).
+The full interface is available in English and Arabic (RTL).
 
 ![Tools](screenshots/tools.jpg)
 ![Arabic interface](screenshots/arabic.jpg)
 
+## Embed a widget
+
+Websites, blogs, schools, mosques, and shops can embed selected tools, including the Ramadan imsakiya:
+
+https://toolbox365.pages.dev/embed/
+
+Arabic embed page: https://toolbox365.pages.dev/ar/embed/
+
 ## Privacy, plainly
 
-Files you open in these tools are processed on your device. They are not
-uploaded to us. There is no sign-up, so there is no account data either.
+Files you open in these tools are processed on your device and are not uploaded to us. There is no sign-up. The site uses privacy-respecting web analytics for aggregate visits, so we do not claim “no tracking” in an absolute sense.
+
+Calculated Ramadan times are estimates, not an official timetable. Follow your mosque adhan and official moon-sighting announcement.
 
 ## Feedback
 
-Found a bug, or a tool you keep looking for and never find for free?
-Open an issue here, or write to sambenko32@gmail.com.
+Found a bug, or a tool you keep looking for and never find for free? Open an issue in this repository or write to sambenko32@gmail.com. Please do not attach private documents or personal data.
 
-Built by HIBO STUDIO. This repository is a showcase; the site source is not
-published here.
+Built by HIBO STUDIO. This repository is a showcase and feedback space; the full site source is not published here.

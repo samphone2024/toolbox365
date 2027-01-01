@@ -1,0 +1,28 @@
+name: Tool request
+description: Suggest a free browser tool
+title: "[Tool] "
+labels: ["enhancement"]
+body:
+  - type: input
+    id: tool
+    attributes:
+      label: Tool name
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem does it solve?
+      description: Give one concrete everyday example.
+    validations:
+      required: true
+  - type: dropdown
+    id: language
+    attributes:
+      label: Language needed
+      options:
+        - Arabic
+        - English
+        - Arabic and English
+        - French
+        - Other

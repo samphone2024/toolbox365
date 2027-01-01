@@ -1,0 +1,28 @@
+name: Bug report
+description: Report a broken tool or page
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: input
+    id: tool
+    attributes:
+      label: Tool or page URL
+      placeholder: https://toolbox365.pages.dev/tools/...
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened?
+      description: Do not attach private documents or personal data. Describe the file type and size instead.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+  - type: input
+    id: device
+    attributes:
+      label: Device and browser
+      placeholder: Android / Chrome, iPhone / Safari, Windows / Edge...
